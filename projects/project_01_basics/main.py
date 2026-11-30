@@ -63,13 +63,9 @@ class Game:
         self.raster.drawRasterLines()
         self.raster.drawRasterNumbers()
 
-        point = {
-            "x": 2.5,
-            "y": 5.234324
-        }
-        raster_point = self.point.calcPointOnRaster(point)
+        raster_point = self.point.calcPointOnRaster(POINT)
         self.point.drawPoint(raster_point, (255, 0, 0))
-        self.point.drawNumbersCoords(point, raster_point, (255, 0, 0))
+        self.point.drawNumbersCoords(POINT, raster_point, (255, 0, 0))
 
         pygame.display.flip()
 
