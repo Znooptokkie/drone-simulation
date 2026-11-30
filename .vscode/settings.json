@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./projects/project_01_basics"
+    ]
+}
