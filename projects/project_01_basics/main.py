@@ -13,7 +13,11 @@ from projects.project_01_basics.config import (
     COLOR_LIGHTGREY
 )
 
+from projects.project_01_basics.simulation import POINT
+
 from projects.project_01_basics.drawings.raster import Raster
+
+from projects.project_01_basics.drawings.point import Point
 
 
 class Game:
@@ -40,6 +44,14 @@ class Game:
             RASTER_LINE_SIZE=RASTER_LINE_SIZE
         )
 
+        self.point = Point(
+            screen=self.screen,
+            RASTER_SPACE=RASTER_SPACE,
+            OORSPRONG=OORSPRONG,
+            font=self.font,
+            COLOR_BLACK=COLOR_BLACK
+        )
+
     def handleEvents(self):
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
@@ -50,6 +62,14 @@ class Game:
 
         self.raster.drawRasterLines()
         self.raster.drawRasterNumbers()
+
+        point = {
+            "x": 2.5,
+            "y": 5.234324
+        }
+        raster_point = self.point.calcPointOnRaster(point)
+        self.point.drawPoint(raster_point, (255, 0, 0))
+        self.point.drawNumbersCoords(point, raster_point, (255, 0, 0))
 
         pygame.display.flip()
 
