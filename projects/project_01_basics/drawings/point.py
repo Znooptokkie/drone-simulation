@@ -7,7 +7,8 @@ class Point:
             RASTER_SPACE,
             OORSPRONG,
             font,
-            COLOR_BLACK
+            COLOR_BLACK,
+            VELOCITY=0
     ):
         self.screen = screen
         self.RASTER_SPACE = RASTER_SPACE
@@ -21,10 +22,10 @@ class Point:
         # y is minus, want pygame kijkt coords vanuit linksboven
         # + en - wordt - 
         # - en - wordt +
-        return (
+        return [
             self.OORSPRONG["x"] + point[0] * self.RASTER_SPACE,
             self.OORSPRONG["y"] - point[1] * self.RASTER_SPACE
-        )
+        ]
     
     def drawPoint(self, raster_point, COLOR=(0, 0, 0)):
         # Teken de punt in de assenstelsel
@@ -39,7 +40,7 @@ class Point:
     def drawNumbersCoords(self, point, raster_point, COLOR=(0, 0, 0)):
         # Teken de text waar de coords in staat e.g. (5, 7)
         coords = self.font.render(
-            f"({point[0]}, {point[1]})", True, COLOR 
+            f"({point[0]:.4f}, {point[1]:.4f})", True, COLOR 
         )
 
         self.screen.blit(

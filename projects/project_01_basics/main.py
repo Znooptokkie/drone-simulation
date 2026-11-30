@@ -10,14 +10,20 @@ from projects.project_01_basics.config import (
     COLOR_GREY,
     RASTER_SPACE,
     RASTER_LINE_SIZE,
-    COLOR_LIGHTGREY
+    COLOR_LIGHTGREY,
+    FPS
 )
 
-from projects.project_01_basics.simulation import POINT
+from projects.project_01_basics.simulation import (
+    POINT,
+    VELOCITY
+)
 
 from projects.project_01_basics.drawings.raster import Raster
 
 from projects.project_01_basics.drawings.point import Point
+
+from projects.project_01_basics.math import VectorMath
 
 
 class Game:
@@ -52,6 +58,11 @@ class Game:
             COLOR_BLACK=COLOR_BLACK
         )
 
+        self.vector_math = VectorMath(
+            POINT,
+            VELOCITY
+        )
+
     def handleEvents(self):
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
@@ -72,9 +83,12 @@ class Game:
     def run(self):
         while self.running:
             self.handleEvents()
-            self.draw()
 
-            self.clock.tick(60)
+            # Laat de vector onafhankelijk bewegen van de FPS
+            self.delta_time = self.clock.tick(FPS) / 1000
+
+            self.draw()
+            self.vector_math.speed(self.delta_time)
 
         pygame.quit()
 

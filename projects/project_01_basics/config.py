@@ -1,6 +1,8 @@
 WIDTH               = 2000
 HEIGHT              = 2000
 
+FPS                 = 120
+
 COORDS              = 2000 / 50
 OORSPRONG           = {"x": (WIDTH / 2), "y": (HEIGHT / 2)}
 
