@@ -18,10 +18,10 @@
 
 ### **3. Beweging toevoegen**
 
-- [ ] Een snelheidsvector definiëren.
-- [ ] Het punt laten bewegen op basis van zijn snelheid.
-- [ ] De verstreken tijd (`delta time`) meenemen.
-- [ ] De beweging onafhankelijk maken van de framerate.
+- [x] Een snelheidsvector definiëren.
+- [x] Het punt laten bewegen op basis van zijn snelheid.
+- [x] De verstreken tijd (`delta time`) meenemen.
+- [x] De beweging onafhankelijk maken van de framerate.
 
 ### **4. Snelheidsvector tekenen**
 
