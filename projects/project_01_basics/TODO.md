@@ -25,23 +25,23 @@
 
 ### **4. Snelheidsvector tekenen**
 
-- [ ] Een vector vanaf het punt tekenen.
-- [ ] De richting en lengte van de vector zichtbaar maken.
-- [ ] De snelheid en richting aanpassen.
+- [x] Een vector vanaf het punt tekenen.
+- [x] De richting en lengte van de vector zichtbaar maken.
+- [x] De snelheid en richting aanpassen.
 
 ### **5. Interactie**
 
-- [ ] Het punt kunnen stoppen.
-- [ ] Het punt opnieuw kunnen starten.
-- [ ] De snelheid kunnen aanpassen.
-- [ ] De positie en snelheid live weergeven.
+- [x] Het punt kunnen stoppen.
+- [x] Het punt opnieuw kunnen starten.
+- [x] De snelheid kunnen aanpassen.
+- [x] De positie en snelheid live weergeven.
 
 ### **Eindresultaat**
 
 Een punt dat:
 
-- [ ] Op een gekozen coördinaat begint.
-- [ ] In iedere richting kan bewegen.
-- [ ] Een instelbare snelheid heeft.
-- [ ] Framerate-onafhankelijk beweegt.
-- [ ] Zijn positie en snelheid toont.
+- [x] Op een gekozen coördinaat begint.
+- [x] In iedere richting kan bewegen.
+- [x] Een instelbare snelheid heeft.
+- [x] Framerate-onafhankelijk beweegt.
+- [x] Zijn positie en snelheid toont.
